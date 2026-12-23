@@ -74,11 +74,11 @@
   <img src="docs/screenshots/MAdkar.png" width="240" alt="نور — الأذكار" />
 </p>
 
-### 📖 القرآن — القارئون والسور والمشغل
+### 📖 المصحف الشريف — القارئون والسور والمشغل
 
 <p align="center">
-  <img src="docs/screenshots/MQuran1.png" width="240" alt="نور — القرآن (استماع)" />
-  <img src="docs/screenshots/MQuran2.png" width="240" alt="نور — القرآن (قراءة)" />
+  <img src="docs/screenshots/MQuran1.png" width="240" alt="نور — المصحف (استماع)" />
+  <img src="docs/screenshots/MQuran2.png" width="240" alt="نور — المصحف (قراءة)" />
 </p>
 
 ### ⚙️ الإعدادات — الموقع والحساب والإشعارات والتشغيل التلقائي والتحديثات
