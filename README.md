@@ -106,51 +106,9 @@
 - يدويًا: **الإعدادات ← التحديثات ← فحص التحديثات الآن** (يعرض إصدارك الحالي وحالة الفحص).
 - بلا إنترنت؟ لا شيء يحدث — صمت تام دون نوافذ أو أخطاء.
 
-## 🛠️ بناء من المصدر
-
-```powershell
-npm install        # التبعيات
-npm start          # تشغيل التطوير
-
-npm run setup      # بناء المُثبّت → release\Noor-Setup-<الإصدار>.exe (يرفع رقم الإصدار تلقائيًا)
-npm run build      # نسخة محمولة → dist\Noor-win32-x64\Noor.exe
-```
-
-**أندرويد:**
-
-```powershell
-npm run android:sync    # نسخ ملفات الواجهة
-npm run android:build   # بناء APK → release\Noor-Android-<الإصدار>.apk
-```
-
-**اختبارات مفيدة:**
-
-```powershell
-npx electron . --screenshot --view=home|adhkar|quran|settings   # لقطة شاشة
-npx electron . --playtest      # اختبار تشغيل التلاوة
-npx electron . --traytest      # اختبار الإخفاء إلى الشريط الجانبي
-npx electron . --notifytest    # اختبار إشعار ويندوز
-npx electron . --adhantest     # اختبار الأذان عند دخول الوقت
-```
-
-## 📁 البنية
-
-| الملف | الوصف |
-|---|---|
-| `main.js` | عملية Electron: النافذة، الشريط، الإشعارات، حساب المواقيت، الأذان، التحديث التلقائي |
-| `preload.js` | جسر آمن (contextBridge) بين الواجهة والعملية الرئيسية |
-| `src/index.html` | بنية الواجهة (4 صفحات: الرئيسية، الأذكار، القرآن، الإعدادات) |
-| `src/styles.css` | التصميم (ثيم أخضر داكن + ذهبي، خطوط Amiri/Tajawal) |
-| `src/app.js` | منطق الواجهة: العدّادات، العدّاد التنازلي، المشغل، الإعدادات |
-| `src/platform.js` | الطبقة المشتركة مع أندرويد (Capacitor) |
-| `src/data/` | بيانات الأذكار، السور، المدن، القرّاء |
-| `android/` | مشروع أندرويد (Capacitor 9) |
-| `tools/` | سكربتات البناء: البيانات، الأيقونة، الإصدار، لقطات الملصقات |
-
 **ملاحظات:**
-- إعدادات ويندوز: `%APPDATA%\noor-app\settings.json` (الأندرويد: localStorage).
 - التلاوات تحتاج إنترنت؛ المواقيت والإشعارات وحساب الأذكار تعمل بدونه.
-- كل بناء يرفع رقم الإصدار تلقائيًا (`package.json` + `versionCode`).
+
 
 ## 🕋 الوقف
 
