@@ -47,11 +47,11 @@
 
 ![واجهة الأذكار](docs/screenshots/adhkar.png)
 
-### 📖 القرآن — القارئون والسور والمشغل
+### 📖 المصحف الشريف — القارئون والسور والمشغل
 
 <p align="center">
-  <img src="docs/screenshots/quran.png" width="49%" alt="واجهة القرآن — استماع" />
-  <img src="docs/screenshots/quran1.png" width="49%" alt="واجهة القرآن — قراءة" />
+  <img src="docs/screenshots/quran.png" width="49%" alt="واجهة المصحف — استماع" />
+  <img src="docs/screenshots/quran1.png" width="49%" alt="واجهة المصحف — قراءة" />
 </p>
 
 ### ⚙️ الإعدادات — الموقع والحساب والإشعارات والتشغيل التلقائي والتحديثات
