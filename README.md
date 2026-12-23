@@ -49,9 +49,10 @@
 
 ### 📖 القرآن — القارئون والسور والمشغل
 
-![واجهة القرآن - استماع](docs/screenshots/quran.png)
-
-![واجهة القرآن - قراءة](docs/screenshots/quran1.png)
+<p align="center">
+  <img src="docs/screenshots/quran.png" width="49%" alt="واجهة القرآن — استماع" />
+  <img src="docs/screenshots/quran1.png" width="49%" alt="واجهة القرآن — قراءة" />
+</p>
 
 ### ⚙️ الإعدادات — الموقع والحساب والإشعارات والتشغيل التلقائي والتحديثات
 
@@ -62,27 +63,31 @@
 
 ### 🏠 الرئيسية — المواقيت والعدّاد والقبلة والتاريخ الهجري
 
-![واجهة الرئيسية](docs/screenshots/MHome1.png)
-
-![واجهة الرئيسية](docs/screenshots/MHome2.png)
+<p align="center">
+  <img src="docs/screenshots/MHome1.png" width="240" alt="نور — الرئيسية" />
+  <img src="docs/screenshots/MHome2.png" width="240" alt="نور — الرئيسية" />
+</p>
 
 ### 📿 الأذكار — الصباح والمساء والنوم مع العدّاد والمصادر
 
-![واجهة الأذكار](docs/screenshots/MAdkar.png)
+<p align="center">
+  <img src="docs/screenshots/MAdkar.png" width="240" alt="نور — الأذكار" />
+</p>
 
 ### 📖 القرآن — القارئون والسور والمشغل
 
-![واجهة القرآن - استماع](docs/screenshots/MQuran1.png)
-
-![واجهة القرآن - قراءة](docs/screenshots/MQuran2.png)
+<p align="center">
+  <img src="docs/screenshots/MQuran1.png" width="240" alt="نور — القرآن (استماع)" />
+  <img src="docs/screenshots/MQuran2.png" width="240" alt="نور — القرآن (قراءة)" />
+</p>
 
 ### ⚙️ الإعدادات — الموقع والحساب والإشعارات والتشغيل التلقائي والتحديثات
 
-![واجهة الإعدادات](docs/screenshots/MSettings1.png)
-
-![واجهة الإعدادات](docs/screenshots/MSettings2.png)
-
-![واجهة الإعدادات](docs/screenshots/MSettings3.png)
+<p align="center">
+  <img src="docs/screenshots/MSettings1.png" width="240" alt="نور — الإعدادات" />
+  <img src="docs/screenshots/MSettings2.png" width="240" alt="نور — الإعدادات" />
+  <img src="docs/screenshots/MSettings3.png" width="240" alt="نور — الإعدادات" />
+</p>
 
 ## ⬇️ التحميل والتثبيت
 
