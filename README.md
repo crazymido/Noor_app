@@ -51,7 +51,6 @@
 
 <p align="center">
   <img src="docs/screenshots/quran1.png" width="49%" alt="واجهة المصحف — استماع" />
-  
   <img src="docs/screenshots/quran.png" width="49%" alt="واجهة المصحف — قراءة" />
 </p>
 
@@ -66,7 +65,6 @@
 
 <p align="center">
   <img src="docs/screenshots/MHome2.png" width="240" alt="نور — الرئيسية" />
-  
   <img src="docs/screenshots/MHome1.png" width="240" alt="نور — الرئيسية" />
 </p>
 
@@ -80,7 +78,6 @@
 
 <p align="center">
   <img src="docs/screenshots/MQuran2.png" width="240" alt="نور — المصحف (استماع)" />
-  
   <img src="docs/screenshots/MQuran1.png" width="240" alt="نور — المصحف (قراءة)" />
 </p>
 
@@ -88,9 +85,7 @@
 
 <p align="center">
   <img src="docs/screenshots/MSettings3.png" width="240" alt="نور — الإعدادات" />
-  
   <img src="docs/screenshots/MSettings2.png" width="240" alt="نور — الإعدادات" />
-  
   <img src="docs/screenshots/MSettings1.png" width="240" alt="نور — الإعدادات" />
 </p>
 
