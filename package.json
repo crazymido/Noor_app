@@ -1,0 +1,84 @@
+{
+  "name": "noor-app",
+  "version": "1.0.13",
+  "description": "نور — تطبيق أذكار وأوقات الصلاة وقارئ القرآن لويندوز",
+  "main": "main.js",
+  "author": "Noor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crazymido/Noor_app.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "shot": "electron . --screenshot --view=home",
+    "ico": "electron tools/make-ico.js",
+    "build": "electron-packager . Noor --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/icon.ico --ignore=\"^/dist($|/)\" --ignore=\"^/tools($|/)\" --ignore=\"^/android($|/)\" --ignore=\"^/release($|/)\" --ignore=\"^/capacitor.config.json$\" --ignore=\"^/node_modules/@capacitor($|/)\" --ignore=\"^/node_modules/@ionic($|/)\" --ignore=\"^/node_modules/native-run($|/)\" --ignore=\"^/README.md$\"",
+    "setup": "node tools/bump-version.js && electron-builder --win nsis --x64 --publish never",
+    "android:sync": "cap sync android",
+    "android:build": "node tools/bump-version.js && node tools/android-build.js",
+    "bump": "node tools/bump-version.js"
+  },
+  "dependencies": {
+    "adhan": "^4.4.6",
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/geolocation": "^9.0.1",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2"
+  },
+  "build": {
+    "appId": "com.noor.app",
+    "productName": "Noor",
+    "copyright": "© 2026 نور",
+    "directories": {
+      "output": "release",
+      "buildResources": "build-res"
+    },
+    "files": [
+      "**/*",
+      "!dist/**",
+      "!release/**",
+      "!tools/**",
+      "!android/**",
+      "!capacitor.config.json",
+      "!node_modules/@capacitor{,/**}",
+      "!*.md",
+      "!*.log"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "نور",
+      "uninstallDisplayName": "نور — أذكار وأوقات الصلاة",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true,
+      "artifactName": "Noor-Setup-${version}.exe"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "crazymido",
+      "repo": "Noor_app",
+      "releaseType": "release"
+    }
+  }
+}

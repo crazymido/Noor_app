@@ -1,0 +1,800 @@
+[
+  {
+    "id": 1,
+    "name": "الفاتحة",
+    "nameSimple": "Al-Fatihah",
+    "ayahs": 7,
+    "place": "مكية"
+  },
+  {
+    "id": 2,
+    "name": "البقرة",
+    "nameSimple": "Al-Baqarah",
+    "ayahs": 286,
+    "place": "مدنية"
+  },
+  {
+    "id": 3,
+    "name": "آل عمران",
+    "nameSimple": "Ali 'Imran",
+    "ayahs": 200,
+    "place": "مدنية"
+  },
+  {
+    "id": 4,
+    "name": "النساء",
+    "nameSimple": "An-Nisa",
+    "ayahs": 176,
+    "place": "مدنية"
+  },
+  {
+    "id": 5,
+    "name": "المائدة",
+    "nameSimple": "Al-Ma'idah",
+    "ayahs": 120,
+    "place": "مدنية"
+  },
+  {
+    "id": 6,
+    "name": "الأنعام",
+    "nameSimple": "Al-An'am",
+    "ayahs": 165,
+    "place": "مكية"
+  },
+  {
+    "id": 7,
+    "name": "الأعراف",
+    "nameSimple": "Al-A'raf",
+    "ayahs": 206,
+    "place": "مكية"
+  },
+  {
+    "id": 8,
+    "name": "الأنفال",
+    "nameSimple": "Al-Anfal",
+    "ayahs": 75,
+    "place": "مدنية"
+  },
+  {
+    "id": 9,
+    "name": "التوبة",
+    "nameSimple": "At-Tawbah",
+    "ayahs": 129,
+    "place": "مدنية"
+  },
+  {
+    "id": 10,
+    "name": "يونس",
+    "nameSimple": "Yunus",
+    "ayahs": 109,
+    "place": "مكية"
+  },
+  {
+    "id": 11,
+    "name": "هود",
+    "nameSimple": "Hud",
+    "ayahs": 123,
+    "place": "مكية"
+  },
+  {
+    "id": 12,
+    "name": "يوسف",
+    "nameSimple": "Yusuf",
+    "ayahs": 111,
+    "place": "مكية"
+  },
+  {
+    "id": 13,
+    "name": "الرعد",
+    "nameSimple": "Ar-Ra'd",
+    "ayahs": 43,
+    "place": "مدنية"
+  },
+  {
+    "id": 14,
+    "name": "ابراهيم",
+    "nameSimple": "Ibrahim",
+    "ayahs": 52,
+    "place": "مكية"
+  },
+  {
+    "id": 15,
+    "name": "الحجر",
+    "nameSimple": "Al-Hijr",
+    "ayahs": 99,
+    "place": "مكية"
+  },
+  {
+    "id": 16,
+    "name": "النحل",
+    "nameSimple": "An-Nahl",
+    "ayahs": 128,
+    "place": "مكية"
+  },
+  {
+    "id": 17,
+    "name": "الإسراء",
+    "nameSimple": "Al-Isra",
+    "ayahs": 111,
+    "place": "مكية"
+  },
+  {
+    "id": 18,
+    "name": "الكهف",
+    "nameSimple": "Al-Kahf",
+    "ayahs": 110,
+    "place": "مكية"
+  },
+  {
+    "id": 19,
+    "name": "مريم",
+    "nameSimple": "Maryam",
+    "ayahs": 98,
+    "place": "مكية"
+  },
+  {
+    "id": 20,
+    "name": "طه",
+    "nameSimple": "Taha",
+    "ayahs": 135,
+    "place": "مكية"
+  },
+  {
+    "id": 21,
+    "name": "الأنبياء",
+    "nameSimple": "Al-Anbya",
+    "ayahs": 112,
+    "place": "مكية"
+  },
+  {
+    "id": 22,
+    "name": "الحج",
+    "nameSimple": "Al-Hajj",
+    "ayahs": 78,
+    "place": "مدنية"
+  },
+  {
+    "id": 23,
+    "name": "المؤمنون",
+    "nameSimple": "Al-Mu'minun",
+    "ayahs": 118,
+    "place": "مكية"
+  },
+  {
+    "id": 24,
+    "name": "النور",
+    "nameSimple": "An-Nur",
+    "ayahs": 64,
+    "place": "مدنية"
+  },
+  {
+    "id": 25,
+    "name": "الفرقان",
+    "nameSimple": "Al-Furqan",
+    "ayahs": 77,
+    "place": "مكية"
+  },
+  {
+    "id": 26,
+    "name": "الشعراء",
+    "nameSimple": "Ash-Shu'ara",
+    "ayahs": 227,
+    "place": "مكية"
+  },
+  {
+    "id": 27,
+    "name": "النمل",
+    "nameSimple": "An-Naml",
+    "ayahs": 93,
+    "place": "مكية"
+  },
+  {
+    "id": 28,
+    "name": "القصص",
+    "nameSimple": "Al-Qasas",
+    "ayahs": 88,
+    "place": "مكية"
+  },
+  {
+    "id": 29,
+    "name": "العنكبوت",
+    "nameSimple": "Al-'Ankabut",
+    "ayahs": 69,
+    "place": "مكية"
+  },
+  {
+    "id": 30,
+    "name": "الروم",
+    "nameSimple": "Ar-Rum",
+    "ayahs": 60,
+    "place": "مكية"
+  },
+  {
+    "id": 31,
+    "name": "لقمان",
+    "nameSimple": "Luqman",
+    "ayahs": 34,
+    "place": "مكية"
+  },
+  {
+    "id": 32,
+    "name": "السجدة",
+    "nameSimple": "As-Sajdah",
+    "ayahs": 30,
+    "place": "مكية"
+  },
+  {
+    "id": 33,
+    "name": "الأحزاب",
+    "nameSimple": "Al-Ahzab",
+    "ayahs": 73,
+    "place": "مدنية"
+  },
+  {
+    "id": 34,
+    "name": "سبإ",
+    "nameSimple": "Saba",
+    "ayahs": 54,
+    "place": "مكية"
+  },
+  {
+    "id": 35,
+    "name": "فاطر",
+    "nameSimple": "Fatir",
+    "ayahs": 45,
+    "place": "مكية"
+  },
+  {
+    "id": 36,
+    "name": "يس",
+    "nameSimple": "Ya-Sin",
+    "ayahs": 83,
+    "place": "مكية"
+  },
+  {
+    "id": 37,
+    "name": "الصافات",
+    "nameSimple": "As-Saffat",
+    "ayahs": 182,
+    "place": "مكية"
+  },
+  {
+    "id": 38,
+    "name": "ص",
+    "nameSimple": "Sad",
+    "ayahs": 88,
+    "place": "مكية"
+  },
+  {
+    "id": 39,
+    "name": "الزمر",
+    "nameSimple": "Az-Zumar",
+    "ayahs": 75,
+    "place": "مكية"
+  },
+  {
+    "id": 40,
+    "name": "غافر",
+    "nameSimple": "Ghafir",
+    "ayahs": 85,
+    "place": "مكية"
+  },
+  {
+    "id": 41,
+    "name": "فصلت",
+    "nameSimple": "Fussilat",
+    "ayahs": 54,
+    "place": "مكية"
+  },
+  {
+    "id": 42,
+    "name": "الشورى",
+    "nameSimple": "Ash-Shuraa",
+    "ayahs": 53,
+    "place": "مكية"
+  },
+  {
+    "id": 43,
+    "name": "الزخرف",
+    "nameSimple": "Az-Zukhruf",
+    "ayahs": 89,
+    "place": "مكية"
+  },
+  {
+    "id": 44,
+    "name": "الدخان",
+    "nameSimple": "Ad-Dukhan",
+    "ayahs": 59,
+    "place": "مكية"
+  },
+  {
+    "id": 45,
+    "name": "الجاثية",
+    "nameSimple": "Al-Jathiyah",
+    "ayahs": 37,
+    "place": "مكية"
+  },
+  {
+    "id": 46,
+    "name": "الأحقاف",
+    "nameSimple": "Al-Ahqaf",
+    "ayahs": 35,
+    "place": "مكية"
+  },
+  {
+    "id": 47,
+    "name": "محمد",
+    "nameSimple": "Muhammad",
+    "ayahs": 38,
+    "place": "مدنية"
+  },
+  {
+    "id": 48,
+    "name": "الفتح",
+    "nameSimple": "Al-Fath",
+    "ayahs": 29,
+    "place": "مدنية"
+  },
+  {
+    "id": 49,
+    "name": "الحجرات",
+    "nameSimple": "Al-Hujurat",
+    "ayahs": 18,
+    "place": "مدنية"
+  },
+  {
+    "id": 50,
+    "name": "ق",
+    "nameSimple": "Qaf",
+    "ayahs": 45,
+    "place": "مكية"
+  },
+  {
+    "id": 51,
+    "name": "الذاريات",
+    "nameSimple": "Adh-Dhariyat",
+    "ayahs": 60,
+    "place": "مكية"
+  },
+  {
+    "id": 52,
+    "name": "الطور",
+    "nameSimple": "At-Tur",
+    "ayahs": 49,
+    "place": "مكية"
+  },
+  {
+    "id": 53,
+    "name": "النجم",
+    "nameSimple": "An-Najm",
+    "ayahs": 62,
+    "place": "مكية"
+  },
+  {
+    "id": 54,
+    "name": "القمر",
+    "nameSimple": "Al-Qamar",
+    "ayahs": 55,
+    "place": "مكية"
+  },
+  {
+    "id": 55,
+    "name": "الرحمن",
+    "nameSimple": "Ar-Rahman",
+    "ayahs": 78,
+    "place": "مدنية"
+  },
+  {
+    "id": 56,
+    "name": "الواقعة",
+    "nameSimple": "Al-Waqi'ah",
+    "ayahs": 96,
+    "place": "مكية"
+  },
+  {
+    "id": 57,
+    "name": "الحديد",
+    "nameSimple": "Al-Hadid",
+    "ayahs": 29,
+    "place": "مدنية"
+  },
+  {
+    "id": 58,
+    "name": "المجادلة",
+    "nameSimple": "Al-Mujadila",
+    "ayahs": 22,
+    "place": "مدنية"
+  },
+  {
+    "id": 59,
+    "name": "الحشر",
+    "nameSimple": "Al-Hashr",
+    "ayahs": 24,
+    "place": "مدنية"
+  },
+  {
+    "id": 60,
+    "name": "الممتحنة",
+    "nameSimple": "Al-Mumtahanah",
+    "ayahs": 13,
+    "place": "مدنية"
+  },
+  {
+    "id": 61,
+    "name": "الصف",
+    "nameSimple": "As-Saf",
+    "ayahs": 14,
+    "place": "مدنية"
+  },
+  {
+    "id": 62,
+    "name": "الجمعة",
+    "nameSimple": "Al-Jumu'ah",
+    "ayahs": 11,
+    "place": "مدنية"
+  },
+  {
+    "id": 63,
+    "name": "المنافقون",
+    "nameSimple": "Al-Munafiqun",
+    "ayahs": 11,
+    "place": "مدنية"
+  },
+  {
+    "id": 64,
+    "name": "التغابن",
+    "nameSimple": "At-Taghabun",
+    "ayahs": 18,
+    "place": "مدنية"
+  },
+  {
+    "id": 65,
+    "name": "الطلاق",
+    "nameSimple": "At-Talaq",
+    "ayahs": 12,
+    "place": "مدنية"
+  },
+  {
+    "id": 66,
+    "name": "التحريم",
+    "nameSimple": "At-Tahrim",
+    "ayahs": 12,
+    "place": "مدنية"
+  },
+  {
+    "id": 67,
+    "name": "الملك",
+    "nameSimple": "Al-Mulk",
+    "ayahs": 30,
+    "place": "مكية"
+  },
+  {
+    "id": 68,
+    "name": "القلم",
+    "nameSimple": "Al-Qalam",
+    "ayahs": 52,
+    "place": "مكية"
+  },
+  {
+    "id": 69,
+    "name": "الحاقة",
+    "nameSimple": "Al-Haqqah",
+    "ayahs": 52,
+    "place": "مكية"
+  },
+  {
+    "id": 70,
+    "name": "المعارج",
+    "nameSimple": "Al-Ma'arij",
+    "ayahs": 44,
+    "place": "مكية"
+  },
+  {
+    "id": 71,
+    "name": "نوح",
+    "nameSimple": "Nuh",
+    "ayahs": 28,
+    "place": "مكية"
+  },
+  {
+    "id": 72,
+    "name": "الجن",
+    "nameSimple": "Al-Jinn",
+    "ayahs": 28,
+    "place": "مكية"
+  },
+  {
+    "id": 73,
+    "name": "المزمل",
+    "nameSimple": "Al-Muzzammil",
+    "ayahs": 20,
+    "place": "مكية"
+  },
+  {
+    "id": 74,
+    "name": "المدثر",
+    "nameSimple": "Al-Muddaththir",
+    "ayahs": 56,
+    "place": "مكية"
+  },
+  {
+    "id": 75,
+    "name": "القيامة",
+    "nameSimple": "Al-Qiyamah",
+    "ayahs": 40,
+    "place": "مكية"
+  },
+  {
+    "id": 76,
+    "name": "الانسان",
+    "nameSimple": "Al-Insan",
+    "ayahs": 31,
+    "place": "مدنية"
+  },
+  {
+    "id": 77,
+    "name": "المرسلات",
+    "nameSimple": "Al-Mursalat",
+    "ayahs": 50,
+    "place": "مكية"
+  },
+  {
+    "id": 78,
+    "name": "النبإ",
+    "nameSimple": "An-Naba",
+    "ayahs": 40,
+    "place": "مكية"
+  },
+  {
+    "id": 79,
+    "name": "النازعات",
+    "nameSimple": "An-Nazi'at",
+    "ayahs": 46,
+    "place": "مكية"
+  },
+  {
+    "id": 80,
+    "name": "عبس",
+    "nameSimple": "'Abasa",
+    "ayahs": 42,
+    "place": "مكية"
+  },
+  {
+    "id": 81,
+    "name": "التكوير",
+    "nameSimple": "At-Takwir",
+    "ayahs": 29,
+    "place": "مكية"
+  },
+  {
+    "id": 82,
+    "name": "الإنفطار",
+    "nameSimple": "Al-Infitar",
+    "ayahs": 19,
+    "place": "مكية"
+  },
+  {
+    "id": 83,
+    "name": "المطففين",
+    "nameSimple": "Al-Mutaffifin",
+    "ayahs": 36,
+    "place": "مكية"
+  },
+  {
+    "id": 84,
+    "name": "الإنشقاق",
+    "nameSimple": "Al-Inshiqaq",
+    "ayahs": 25,
+    "place": "مكية"
+  },
+  {
+    "id": 85,
+    "name": "البروج",
+    "nameSimple": "Al-Buruj",
+    "ayahs": 22,
+    "place": "مكية"
+  },
+  {
+    "id": 86,
+    "name": "الطارق",
+    "nameSimple": "At-Tariq",
+    "ayahs": 17,
+    "place": "مكية"
+  },
+  {
+    "id": 87,
+    "name": "الأعلى",
+    "nameSimple": "Al-A'la",
+    "ayahs": 19,
+    "place": "مكية"
+  },
+  {
+    "id": 88,
+    "name": "الغاشية",
+    "nameSimple": "Al-Ghashiyah",
+    "ayahs": 26,
+    "place": "مكية"
+  },
+  {
+    "id": 89,
+    "name": "الفجر",
+    "nameSimple": "Al-Fajr",
+    "ayahs": 30,
+    "place": "مكية"
+  },
+  {
+    "id": 90,
+    "name": "البلد",
+    "nameSimple": "Al-Balad",
+    "ayahs": 20,
+    "place": "مكية"
+  },
+  {
+    "id": 91,
+    "name": "الشمس",
+    "nameSimple": "Ash-Shams",
+    "ayahs": 15,
+    "place": "مكية"
+  },
+  {
+    "id": 92,
+    "name": "الليل",
+    "nameSimple": "Al-Layl",
+    "ayahs": 21,
+    "place": "مكية"
+  },
+  {
+    "id": 93,
+    "name": "الضحى",
+    "nameSimple": "Ad-Duhaa",
+    "ayahs": 11,
+    "place": "مكية"
+  },
+  {
+    "id": 94,
+    "name": "الشرح",
+    "nameSimple": "Ash-Sharh",
+    "ayahs": 8,
+    "place": "مكية"
+  },
+  {
+    "id": 95,
+    "name": "التين",
+    "nameSimple": "At-Tin",
+    "ayahs": 8,
+    "place": "مكية"
+  },
+  {
+    "id": 96,
+    "name": "العلق",
+    "nameSimple": "Al-'Alaq",
+    "ayahs": 19,
+    "place": "مكية"
+  },
+  {
+    "id": 97,
+    "name": "القدر",
+    "nameSimple": "Al-Qadr",
+    "ayahs": 5,
+    "place": "مكية"
+  },
+  {
+    "id": 98,
+    "name": "البينة",
+    "nameSimple": "Al-Bayyinah",
+    "ayahs": 8,
+    "place": "مدنية"
+  },
+  {
+    "id": 99,
+    "name": "الزلزلة",
+    "nameSimple": "Az-Zalzalah",
+    "ayahs": 8,
+    "place": "مدنية"
+  },
+  {
+    "id": 100,
+    "name": "العاديات",
+    "nameSimple": "Al-'Adiyat",
+    "ayahs": 11,
+    "place": "مكية"
+  },
+  {
+    "id": 101,
+    "name": "القارعة",
+    "nameSimple": "Al-Qari'ah",
+    "ayahs": 11,
+    "place": "مكية"
+  },
+  {
+    "id": 102,
+    "name": "التكاثر",
+    "nameSimple": "At-Takathur",
+    "ayahs": 8,
+    "place": "مكية"
+  },
+  {
+    "id": 103,
+    "name": "العصر",
+    "nameSimple": "Al-'Asr",
+    "ayahs": 3,
+    "place": "مكية"
+  },
+  {
+    "id": 104,
+    "name": "الهمزة",
+    "nameSimple": "Al-Humazah",
+    "ayahs": 9,
+    "place": "مكية"
+  },
+  {
+    "id": 105,
+    "name": "الفيل",
+    "nameSimple": "Al-Fil",
+    "ayahs": 5,
+    "place": "مكية"
+  },
+  {
+    "id": 106,
+    "name": "قريش",
+    "nameSimple": "Quraysh",
+    "ayahs": 4,
+    "place": "مكية"
+  },
+  {
+    "id": 107,
+    "name": "الماعون",
+    "nameSimple": "Al-Ma'un",
+    "ayahs": 7,
+    "place": "مكية"
+  },
+  {
+    "id": 108,
+    "name": "الكوثر",
+    "nameSimple": "Al-Kawthar",
+    "ayahs": 3,
+    "place": "مكية"
+  },
+  {
+    "id": 109,
+    "name": "الكافرون",
+    "nameSimple": "Al-Kafirun",
+    "ayahs": 6,
+    "place": "مكية"
+  },
+  {
+    "id": 110,
+    "name": "النصر",
+    "nameSimple": "An-Nasr",
+    "ayahs": 3,
+    "place": "مدنية"
+  },
+  {
+    "id": 111,
+    "name": "المسد",
+    "nameSimple": "Al-Masad",
+    "ayahs": 5,
+    "place": "مكية"
+  },
+  {
+    "id": 112,
+    "name": "الإخلاص",
+    "nameSimple": "Al-Ikhlas",
+    "ayahs": 4,
+    "place": "مكية"
+  },
+  {
+    "id": 113,
+    "name": "الفلق",
+    "nameSimple": "Al-Falaq",
+    "ayahs": 5,
+    "place": "مكية"
+  },
+  {
+    "id": 114,
+    "name": "الناس",
+    "nameSimple": "An-Nas",
+    "ayahs": 6,
+    "place": "مكية"
+  }
+]

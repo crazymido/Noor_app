@@ -1,0 +1,18 @@
+{
+  "location": { "lat": 21.4225, "lng": 39.8262, "city": "مكة المكرمة", "country": "السعودية", "tz": "Asia/Riyadh", "auto": false },
+  "locationDetected": false,
+  "method": "MuslimWorldLeague",
+  "madhab": "Shafi",
+  "hijriOffset": 0,
+  "notify": { "prayer": true, "adhkar": true, "adhan": true, "adhanMode": "full", "minutesBefore": 0 },
+  "reminders": {
+    "morning": { "enabled": true, "time": "07:00" },
+    "evening": { "enabled": true, "time": "17:00" },
+    "sleep": { "enabled": false, "time": "22:30" }
+  },
+  "remind": { "enabled": true, "interval": 30, "kind": "mix" },
+  "nawafil": { "qiyam": { "enabled": true, "offset": 0 }, "duha": { "enabled": true, "offset": 20 } },
+  "quran": { "reciterId": null, "moshafIndex": 0 },
+  "wird": { "enabled": true, "type": "pages", "amount": 2 },
+  "counters": {}
+}

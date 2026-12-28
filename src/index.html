@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com 'self'; img-src 'self' data:; media-src 'self' file: https://cdn.mp3quran.net https://*.mp3quran.net; connect-src 'self' https://mp3quran.net https://www.mp3quran.net https://nominatim.openstreetmap.org https://ipwho.is https://api.github.com https://github.com https://objects.githubusercontent.com;" />
+  <title>نور — أذكار وأوقات الصلاة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- ============ الشريط الجانبي ============ -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">ن</div>
+        <div class="brand-name">نور</div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-view="home" title="الرئيسية">
+          <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+          <span>الرئيسية</span>
+        </button>
+        <button class="nav-btn" data-view="adhkar" title="الأذكار">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><circle cx="17" cy="8.5" r="2.2"/><circle cx="18.5" cy="14" r="2.2"/><circle cx="14.5" cy="18.5" r="2.2"/><circle cx="9" cy="18.5" r="2.2"/><circle cx="5.5" cy="14" r="2.2"/><circle cx="7" cy="8.5" r="2.2"/></svg>
+          <span>الأذكار</span>
+        </button>
+        <button class="nav-btn" data-view="quran" title="القرآن">
+          <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg>
+          <span>القرآن</span>
+        </button>
+        <button class="nav-btn" data-view="hifz" title="الحفظ والتسميع">
+          <svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1zm3 5v2.2l1.9-1.1 1.9 1.1V8H9z"/></svg>
+          <span>الحفظ</span>
+        </button>
+        <button class="nav-btn" data-view="settings" title="الإعدادات">
+          <svg viewBox="0 0 24 24"><path d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm8.3 3.4c0 .5 0 1-.1 1.4l2 1.6-1.9 3.3-2.4-.9c-.7.6-1.5 1.1-2.3 1.5l-.4 2.5h-3.8l-.4-2.5c-.8-.4-1.6-.9-2.3-1.5l-2.4.9L4.3 15l2-1.6a8 8 0 0 1 0-2.8l-2-1.6 1.9-3.3 2.4.9c.7-.6 1.5-1.1 2.3-1.5l.4-2.5h3.8l.4 2.5c.8.4 1.6.9 2.3 1.5l2.4-.9 1.9 3.3-2 1.6c.1.4.1.9.1 1.4z"/></svg>
+          <span>الإعدادات</span>
+        </button>
+      </nav>
+
+      <div class="dedication">
+        <span class="ded-orn">◇</span>
+        صدقة جارية عن روح والدي (الشيخ حسان عدرة)
+        <span class="ded-orn">◇</span>
+      </div>
+
+      <div class="sidebar-foot">
+        <div class="mini-clock" id="miniClock">--:--</div>
+        <div class="mini-hijri" id="miniHijri"></div>
+      </div>
+    </aside>
+
+    <!-- ============ المحتوى ============ -->
+    <main class="content">
+      <!-- ---------- الرئيسية ---------- -->
+      <section class="view active" id="view-home">
+        <header class="view-head">
+          <div>
+            <h1>السلام عليكم ورحمة الله</h1>
+            <p class="sub" id="homeSub">—</p>
+            <p class="waqf-line">◇ صدقة جارية عن روح والدي (الشيخ حسان عدرة) ◇</p>
+          </div>
+          <div class="head-date">
+            <div class="hijri-line" id="hijriDate">—</div>
+            <div class="greg-line" id="gregDate">—</div>
+          </div>
+        </header>
+
+        <div class="home-grid">
+          <!-- الصلاة القادمة -->
+          <div class="card next-prayer">
+            <div class="np-glow"></div>
+            <div class="np-label">الصلاة القادمة</div>
+            <div class="np-main">
+              <div class="np-name" id="npName">—</div>
+              <div class="np-time" id="npTime">--:--</div>
+            </div>
+            <div class="np-countdown">متبقٍ <span id="npCountdown">--:--:--</span></div>
+            <div class="np-progress"><div class="np-bar" id="npBar"></div></div>
+            <div class="np-meta">
+              <span id="npLocation">—</span>
+              <span id="npMethod">—</span>
+            </div>
+          </div>
+
+          <!-- مواقيت اليوم -->
+          <div class="card times-card">
+            <div class="card-title">مواقيت الصلاة اليوم</div>
+            <div class="times-grid" id="timesGrid"></div>
+            <div class="times-nf" id="nawafilLine">—</div>
+          </div>
+
+          <!-- التاريخ الهجري -->
+          <div class="card hijri-card">
+            <div class="card-title">التاريخ الهجري</div>
+            <div class="hijri-big" id="hijriBig">—</div>
+            <div class="hijri-small" id="hijriSmall">—</div>
+            <div class="hijri-greg" id="hijriGreg">—</div>
+          </div>
+
+          <!-- الورد اليومي -->
+          <div class="card wird-card" id="wirdCard">
+            <div class="card-title">وردك اليومي</div>
+            <div class="wird-main"><b id="wirdCount">0</b><span id="wirdGoal">/ 2 صفحة</span></div>
+            <div class="ap-bar wird-bar"><div id="wirdBar"></div></div>
+            <button class="btn wird-btn" id="btnWirdResume">↩ متابعة القراءة</button>
+            <div class="hint wird-pos" id="wirdPos">ابدأ القراءة ليُحفظ موضعك تلقائيًا</div>
+          </div>
+
+          <!-- اتجاه القبلة -->
+          <div class="card qibla-card">
+            <div class="card-title">اتجاه القبلة</div>
+            <div class="compass">
+              <div class="compass-ring">
+                <span class="c-dir n">ش</span>
+                <span class="c-dir e">ق</span>
+                <span class="c-dir s">ج</span>
+                <span class="c-dir w">غ</span>
+                <div class="compass-needle" id="qiblaNeedle">
+                  <svg viewBox="0 0 24 24"><path d="M12 2.5 15.5 12 12 9.8 8.5 12z"/></svg>
+                  <div class="needle-line"></div>
+                </div>
+                <div class="compass-kaba">🕋</div>
+              </div>
+            </div>
+            <div class="qibla-deg" id="qiblaDegBox"><span id="qiblaDeg">—</span>° من الشمال</div>
+            <div class="qibla-hint" id="qiblaHint"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- الأذكار ---------- -->
+      <section class="view" id="view-adhkar">
+        <header class="view-head">
+          <div>
+            <h1>الأذكار</h1>
+            <p class="sub">اضغط على الذكر لعدّه — يُحفظ تقدّمك تلقائيًا</p>
+          </div>
+          <div class="head-right">
+            <button class="btn ghost" id="btnSpeakAll">🔊 تشغيل صوتي</button>
+            <button class="btn ghost" id="btnCircle">🌀 حلقة ذكر</button>
+            <button class="btn ghost" id="resetCategory">تصفير العدّاد</button>
+          </div>
+        </header>
+
+        <div class="chips" id="adhkarChips"></div>
+
+        <div class="adhkar-progress">
+          <div class="ap-text"><span id="adhkarDone">0</span> / <span id="adhkarTotal">0</span></div>
+          <div class="ap-bar"><div id="adhkarBar"></div></div>
+        </div>
+
+        <div class="adhkar-list" id="adhkarList"></div>
+
+        <!-- حلقة الذكر (شاشة كاملة) -->
+        <div class="circle-overlay" id="circleOverlay" hidden>
+          <div class="circle-card">
+            <div class="circle-head">
+              <select id="circleCat" title="اختر فئة الأذكار"></select>
+              <button class="ts-close" id="circleClose" title="إغلاق">✕</button>
+            </div>
+            <div class="circle-title" id="circleTitle">—</div>
+            <div class="circle-ring">
+              <svg viewBox="0 0 120 120">
+                <circle class="cr-bg" cx="60" cy="60" r="54"></circle>
+                <circle class="cr-fg" id="circleFg" cx="60" cy="60" r="54"></circle>
+              </svg>
+              <div class="circle-tap" id="circleTap">
+                <div class="circle-dhikr" id="circleDhikr">—</div>
+                <div class="circle-count"><b id="circleN">٠</b><small id="circleGoal">/٠</small></div>
+              </div>
+            </div>
+            <div class="circle-sub" id="circleSub">اضغط الدائرة في كل مرة تذكرها</div>
+            <div class="circle-actions">
+              <button class="hz-btn nav" id="circlePrev" title="السابق">▶</button>
+              <button class="hz-btn" id="circleSpeak">🔊 نطق</button>
+              <button class="hz-btn bad" id="circleReset">تصفير</button>
+              <button class="hz-btn nav" id="circleNext" title="التالي">◀</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- القرآن ---------- -->
+      <section class="view" id="view-quran">
+        <header class="view-head">
+          <div>
+            <h1>المصحف الشريف</h1>
+            <p class="sub" id="quranSub">اختر القارئ والسورة واستمع — تلاوات كاملة للسور</p>
+          </div>
+          <div class="head-right">
+            <div class="mode-toggle" id="quranMode">
+              <button class="mode-btn active" data-mode="listen" title="الاستماع">🎧 استماع</button>
+              <button class="mode-btn" data-mode="read" title="القراءة">📖 قراءة</button>
+            </div>
+            <div class="reciter-box" id="reciterBox">
+              <label>القارئ</label>
+              <select id="reciterSelect"></select>
+            </div>
+          </div>
+        </header>
+
+        <!-- وضع القراءة (المصحف) -->
+        <div class="read-pane" id="readPane" hidden>
+          <div class="read-toolbar">
+            <button class="rt-btn" id="btnReadPrev" title="السورة السابقة">▶</button>
+            <select id="readSurahSel" class="read-surah-sel" title="اختر سورة"></select>
+            <button class="rt-btn" id="btnReadNext" title="السورة التالية">◀</button>
+
+            <div class="read-search">
+              <input type="search" id="ayahSearch" placeholder="ابحث في القرآن الكريم…" autocomplete="off" />
+              <div class="search-pop" id="searchPop" hidden></div>
+            </div>
+
+            <div class="font-ctrl">
+              <button class="rt-btn rt-txt" id="btnFontDown" title="تصغير الخط">أ−</button>
+              <button class="rt-btn rt-txt" id="btnFontUp" title="تكبير الخط">أ＋</button>
+            </div>
+
+            <button class="rt-resume" id="btnResume" hidden>↩ العودة إلى آخر موضع</button>
+
+            <div class="wird-chip" id="wirdChip" title="وردك اليومي" hidden>📖 ورد اليوم <b id="wirdChipN">0/2</b></div>
+          </div>
+
+          <div class="read-scroll" id="readScroll">
+            <div class="read-inner" id="readInner"></div>
+          </div>
+        </div>
+
+        <!-- لوحة التفسير (تنزل من الأسفل عند النقر على آية) -->
+        <div class="tafsir-sheet" id="tafsirSheet" hidden>
+          <div class="ts-backdrop" id="tsBackdrop"></div>
+          <div class="ts-card">
+            <div class="ts-head">
+              <div class="ts-title">
+                <div class="ts-ref" id="tsRef">—</div>
+                <div class="ts-ayah" id="tsAyah">—</div>
+              </div>
+              <button class="ts-close" id="tsClose" title="إغلاق">✕</button>
+            </div>
+            <div class="ts-tabs" id="tsTabs">
+              <button class="ts-tab active" data-t="muyassar">تفسير الميسّر</button>
+              <button class="ts-tab" data-t="jalalayn">تفسير الجلالين</button>
+            </div>
+            <div class="ts-body" id="tsBody"><div class="ts-loading">جارٍ تحميل التفسير…</div></div>
+            <div class="ts-actions">
+              <button class="ts-act" id="tsShare">↗ مشاركة الآية</button>
+              <button class="ts-act" id="tsImage">🖼 صورة الآية</button>
+              <button class="ts-act" id="tsCopy">📋 نسخ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quran-toolbar">
+          <input type="search" id="surahSearch" placeholder="ابحث عن سورة…" />
+          <div class="surah-count"><span id="surahShown">114</span> سورة</div>
+          <div class="dl-wrap">
+            <button class="btn ghost dl-btn" id="btnDlMenu">⬇ تنزيل التلاوات</button>
+            <div class="dl-pop" id="dlPop" hidden>
+              <div class="dlp-title">استماع بدون إنترنت</div>
+              <button class="dlp-item" id="dlpSurah">🎧 تنزيل السورة المُشغَّلة</button>
+              <div class="dlp-row">
+                <select id="dlpJuz" title="اختر جزءًا"></select>
+                <button class="dlp-item slim" id="dlpJuzGo">⬇ تنزيل الجزء</button>
+              </div>
+              <button class="dlp-item" id="dlpAll">📚 تنزيل المصحف كاملًا</button>
+              <div class="dlp-meta" id="dlpMeta">المساحة المستخدمة: —</div>
+              <button class="dlp-item danger" id="dlpClear">🗑 حذف كل التنزيلات</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="dl-status" id="dlStatus" hidden></div>
+
+        <div class="surah-list" id="surahList"></div>
+
+        <!-- مشغل الصوت -->
+        <div class="player" id="player">
+          <button class="p-btn" id="btnPrev" title="السورة السابقة">
+            <svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zm12 0v14L9 12z"/></svg>
+          </button>
+          <button class="p-btn play" id="btnPlay" title="تشغيل / إيقاف">
+            <svg id="iconPlay" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <svg id="iconPause" viewBox="0 0 24 24" style="display:none"><path d="M7 5h3.5v14H7zm6.5 0H17v14h-3.5z"/></svg>
+          </button>
+          <button class="p-btn" id="btnNext" title="السورة التالية">
+            <svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM6 5v14l9-7z"/></svg>
+          </button>
+
+          <div class="p-info">
+            <div class="p-surah" id="pSurah">اختر سورة</div>
+            <div class="p-reciter" id="pReciter">—</div>
+          </div>
+
+          <div class="p-seek">
+            <span class="p-time" id="pCur">0:00</span>
+            <input type="range" id="seek" min="0" max="100" value="0" step="0.1" />
+            <span class="p-time" id="pDur">0:00</span>
+          </div>
+
+          <div class="p-volume">
+            <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>
+            <input type="range" id="volume" min="0" max="1" step="0.02" value="1" />
+          </div>
+        </div>
+        <audio id="audio" preload="none"></audio>
+      </section>
+
+      <!-- ---------- الحفظ والتسميع ---------- -->
+      <section class="view" id="view-hifz">
+        <header class="view-head">
+          <div>
+            <h1>الحفظ والتسميع</h1>
+            <p class="sub">اختر نطاقًا للحفظ — إخفاء تدريجي للكلمات والآيات ومراجعة يومية مجدولة</p>
+          </div>
+          <button class="btn ghost" id="btnNewPlan">＋ خطة جديدة</button>
+        </header>
+
+        <div class="chips" id="hifzChips"></div>
+
+        <!-- نموذج خطة جديدة -->
+        <div class="card hifz-new" id="planForm" hidden>
+          <div class="card-title">خطة حفظ جديدة</div>
+          <div class="plan-fields">
+            <label class="field"><span>من السورة</span><select id="pfFromS"></select></label>
+            <label class="field"><span>الآية</span><input type="number" id="pfFromA" min="1" value="1" /></label>
+            <label class="field"><span>إلى السورة</span><select id="pfToS"></select></label>
+            <label class="field"><span>الآية</span><input type="number" id="pfToA" min="1" value="1" /></label>
+            <label class="field"><span>طريقة الإخفاء</span>
+              <select id="pfMode">
+                <option value="words">إخفاء كلمات تدريجياً</option>
+                <option value="ayahs">إخفاء الآيات كاملة</option>
+              </select>
+            </label>
+          </div>
+          <div class="row" style="margin-top:14px">
+            <button class="btn" id="pfSave">إنشاء الخطة</button>
+            <button class="btn ghost" id="pfCancel">إلغاء</button>
+            <span class="hint" id="pfHint"></span>
+          </div>
+        </div>
+
+        <div class="hifz-grid">
+          <!-- التقدّم -->
+          <div class="card">
+            <div class="card-title">تقدّم الخطة</div>
+            <div class="hz-stat-row">
+              <div class="hz-stat"><b id="hzTotal">0</b><span>آية في الخطة</span></div>
+              <div class="hz-stat"><b id="hzMastered">0</b><span>متقنة ✓</span></div>
+              <div class="hz-stat"><b id="hzDue">0</b><span>مراجعة اليوم</span></div>
+            </div>
+            <div class="ap-bar hz-bar"><div id="hzBar"></div></div>
+            <div class="row" style="margin-top:14px; gap:8px">
+              <button class="btn" id="btnReview" hidden>📿 ابدأ المراجعة اليومية</button>
+              <button class="btn ghost" id="btnContinue">▶ متابعة الحفظ</button>
+            </div>
+            <div class="hint" id="hzNext" style="margin-top:10px">—</div>
+          </div>
+
+          <!-- التسميع -->
+          <div class="card hifz-practice">
+            <div class="card-title">منطقة التسميع <span class="hz-session-label" id="hzSessionLabel"></span></div>
+            <div class="hz-ayah-box" id="hzAyahBox"><div class="hz-empty">اختر خطة وابدأ التسميع — أو أنشئ خطة جديدة</div></div>
+            <div class="hz-controls" id="hzControls" hidden>
+              <button class="hz-btn reveal" id="hzReveal">👁 إظهار الكل</button>
+              <button class="hz-btn bad" id="hzWrong">✗ زللت</button>
+              <button class="hz-btn good" id="hzCorrect">✓ أصبت</button>
+              <button class="hz-btn nav" id="hzPrev" title="السابق">▶</button>
+              <button class="hz-btn nav" id="hzNextA" title="التالي">◀</button>
+            </div>
+            <div class="hint" id="hzTip" style="margin-top:10px">ستُخفى الكلمات تدريجياً كلما ارتقت مرتبتك في الآية — انقر الكلمة المخفية لإظهارها مؤقتاً.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- الإعدادات ---------- -->
+      <section class="view" id="view-settings">
+        <header class="view-head">
+          <div>
+            <h1>الإعدادات</h1>
+            <p class="sub">الموقع، طريقة الحساب، الإشعارات وردّ الأذكار</p>
+          </div>
+          <button class="btn" id="btnSave">حفظ الإعدادات</button>
+        </header>
+
+        <div class="settings-grid">
+          <div class="card set-card">
+            <div class="card-title">الموقع</div>
+            <div class="row">
+              <button class="btn ghost" id="btnDetect">📍 تحديد موقعي تلقائيًا</button>
+              <span class="hint" id="locStatus">—</span>
+            </div>
+            <label class="field">
+              <span>المدينة</span>
+              <select id="citySelect"></select>
+            </label>
+            <div class="coords" id="coords">—</div>
+          </div>
+
+          <div class="card set-card">
+            <div class="card-title">حساب المواقيت</div>
+            <label class="field">
+              <span>طريقة الحساب</span>
+              <select id="methodSelect">
+                <option value="MuslimWorldLeague">رابطة العالم الإسلامي</option>
+                <option value="Egyptian">الهيئة المصرية العامة للمساحة</option>
+                <option value="UmmAlQura">أم القرى — مكة</option>
+                <option value="Karachi">جامعة العلوم الإسلامية — كراتشي</option>
+                <option value="Dubai">دبي</option>
+                <option value="Qatar">قطر</option>
+                <option value="Kuwait">الكويت</option>
+                <option value="Singapore">سنغافورة</option>
+                <option value="MoonsightingCommittee">لجنة رؤية الهلال</option>
+                <option value="NorthAmerica">أمريكا الشمالية</option>
+                <option value="Turkey">تركيا</option>
+                <option value="Tehran">طهران</option>
+                <option value="Other">أخرى</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>المذهب (حساب العصر)</span>
+              <select id="madhabSelect">
+                <option value="Shafi">الشافعي (الظل)</option>
+                <option value="Hanafi">الحنفي (الظل المزدوج)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>تعديل التاريخ الهجري (يوم)</span>
+              <input type="number" id="hijriOffset" min="-3" max="3" step="1" />
+            </label>
+          </div>
+
+          <div class="card set-card">
+            <div class="card-title">إشعارات الصلاة</div>
+            <label class="switch"><input type="checkbox" id="notifyPrayer" /><span class="slider"></span>
+              <span class="sw-label">إشعار عند دخول وقت الصلاة</span></label>
+            <label class="switch"><input type="checkbox" id="notifyAdhan" /><span class="slider"></span>
+              <span class="sw-label">🔊 تشغيل الأذان عند دخول الوقت</span></label>
+            <label class="field">
+              <span>صوت الأذان</span>
+              <select id="adhanMode">
+                <option value="full">أذان كامل</option>
+                <option value="takbir">تكبيرتان فقط (مختصر)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>تنبيه قبل الصلاة بـ (دقيقة)</span>
+              <select id="minutesBefore">
+                <option value="0">بدون تنبيه</option>
+                <option value="10">10 دقائق</option>
+                <option value="15">15 دقيقة</option>
+                <option value="30">30 دقيقة</option>
+              </select>
+            </label>
+            <button class="btn ghost" id="btnTestNotify">🔔 تجربة الإشعار</button>
+          </div>
+
+          <div class="card set-card" id="autostartCard" hidden>
+            <div class="card-title">بدء التشغيل</div>
+            <label class="switch"><input type="checkbox" id="autostart" /><span class="slider"></span>
+              <span class="sw-label">🚀 تشغيل نور تلقائيًا مع بدء ويندوز</span></label>
+            <div class="hint">يبدأ التطبيق في الخلفية (الشريط الجانبي) — الإشعارات والأذان تعمل من أول لحظة.</div>
+          </div>
+
+          <div class="card set-card" id="updateCard" hidden>
+            <div class="card-title">التحديثات</div>
+            <div class="field"><span>الإصدار الحالي</span><div id="curVersion" class="hint">—</div></div>
+            <button class="btn ghost" id="btnCheckUpdate">🔄 فحص التحديثات الآن</button>
+            <div class="hint" id="updateStatus">الفحص التلقائي يعمل عند بدء التشغيل وكل يوم.</div>
+          </div>
+
+          <div class="card set-card">
+            <div class="card-title">الورد اليومي</div>
+            <label class="switch"><input type="checkbox" id="wirdEnabled" /><span class="slider"></span>
+              <span class="sw-label">📖 تفعيل ورد يومي ومتابعة آخر موضع</span></label>
+            <label class="field">
+              <span>نوع الورد</span>
+              <select id="wirdType">
+                <option value="pages">صفحات من المصحف</option>
+                <option value="ayahs">آيات</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>العدد اليومي</span>
+              <input type="number" id="wirdAmount" min="1" max="604" step="1" />
+            </label>
+            <div class="hint">يُحتسب تقدّمك تلقائيًا أثناء القراءة — ويكمل من آخر آية وقفت عندها.</div>
+          </div>
+
+          <div class="card set-card">
+            <div class="card-title">تذكيرات النافلة</div>
+            <label class="switch"><input type="checkbox" id="remQiyam" /><span class="slider"></span>
+              <span class="sw-label">🌙 تذكير قيام الليل (الثلث الأخير)</span></label>
+            <label class="field">
+              <span>التنبيه</span>
+              <select id="qiyamOffset">
+                <option value="0">عند بداية الثلث الأخير</option>
+                <option value="15">قبله بـ15 دقيقة</option>
+                <option value="30">قبله بـ30 دقيقة</option>
+                <option value="60">قبله بساعة</option>
+              </select>
+            </label>
+            <label class="switch"><input type="checkbox" id="remDuha" /><span class="slider"></span>
+              <span class="sw-label">☀️ تذكير صلاة الضحى</span></label>
+            <label class="field">
+              <span>الوقت</span>
+              <select id="duhaOffset">
+                <option value="20">بعد الشروق بـ20 دقيقة</option>
+                <option value="30">بعد الشروق بـ30 دقيقة</option>
+                <option value="45">بعد الشروق بـ45 دقيقة</option>
+                <option value="60">بعد الشروق بساعة</option>
+              </select>
+            </label>
+            <div class="hint">يُحسب الثلث الأخير من الليل فعليًا بين المغرب وفجر الغد — ويُحسب وقت الضحى بعد الشروق حسب موقعك.</div>
+          </div>
+
+          <div class="card set-card">
+            <div class="card-title">تذكير الأذكار</div>
+            <label class="switch"><input type="checkbox" id="remMorning" /><span class="slider"></span>
+              <span class="sw-label">أذكار الصباح</span></label>
+            <label class="field inline"><span>الوقت</span><input type="time" id="remMorningTime" /></label>
+            <label class="switch"><input type="checkbox" id="remEvening" /><span class="slider"></span>
+              <span class="sw-label">أذكار المساء</span></label>
+            <label class="field inline"><span>الوقت</span><input type="time" id="remEveningTime" /></label>
+            <label class="switch"><input type="checkbox" id="remSleep" /><span class="slider"></span>
+              <span class="sw-label">أذكار النوم</span></label>
+            <label class="field inline"><span>الوقت</span><input type="time" id="remSleepTime" /></label>
+          </div>
+
+          <div class="card set-card">
+            <div class="card-title">تذكير مستمر بآيات وأدعية وأذكار</div>
+            <label class="switch"><input type="checkbox" id="remindEnabled" /><span class="slider"></span>
+              <span class="sw-label">تفعيل التذكير الدوري (إشعار)</span></label>
+            <label class="field">
+              <span>المدة — كل (… دقيقة)</span>
+              <select id="remindInterval">
+                <option value="10">10 دقائق</option>
+                <option value="15">15 دقيقة</option>
+                <option value="20">20 دقيقة</option>
+                <option value="30">30 دقيقة</option>
+                <option value="45">45 دقيقة</option>
+                <option value="60">كل ساعة</option>
+                <option value="90">ساعة ونصف</option>
+                <option value="120">كل ساعتين</option>
+                <option value="180">كل 3 ساعات</option>
+                <option value="360">كل 6 ساعات</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>نوع المحتوى</span>
+              <select id="remindKind">
+                <option value="mix">مزيج (آيات وأدعية وأذكار)</option>
+                <option value="verse">آيات قرآنية فقط</option>
+                <option value="dua">أدعية فقط</option>
+                <option value="adhkar">أذكار فقط</option>
+              </select>
+            </label>
+            <div class="row" style="margin-top:16px">
+              <button class="btn ghost" id="btnRemindSample">🔔 تجربة التذكير</button>
+              <span class="hint" id="remindStatus">التذكير متوقف</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="dedication-mobile">◇ صدقة جارية عن روح والدي (الشيخ حسان عدرة) ◇</p>
+        <p class="foot-note">نور — تطبيق أذكار وأوقات الصلاة · المواقيت تُحسب محليًا عبر مكتبة adhan · التلاوات من شبكة mp3quran.net</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="data/data.js"></script>
+  <script src="data/meta.js"></script>
+  <script src="vendor/adhan.js"></script>
+  <script src="platform.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
